@@ -1,0 +1,5 @@
+
+    Machine Learning is a field of artificial intelligence that focuses on building systems that learn from data.
+    It is a popular language for web development, data analysis, artificial intelligence, and more.
+    Python is a general-purpose language that can be used for a wide range of applications.
+    

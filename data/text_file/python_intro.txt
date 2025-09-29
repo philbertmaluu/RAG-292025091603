@@ -1,0 +1,5 @@
+
+    Python is a high-level, interpreted programming language that is easy to learn and use.
+    It is a popular language for web development, data analysis, artificial intelligence, and more.
+    Python is a general-purpose language that can be used for a wide range of applications.
+    
