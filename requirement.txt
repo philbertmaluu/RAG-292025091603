@@ -7,3 +7,5 @@ sentence-transformers
 faiss-cpu
 chromadb
 reportlab
+torch>=2.2.0
+moviepy
